@@ -34,7 +34,7 @@ The production-ready files are generated in `dist/`.
 - How it works: `/how-it-works`
 - Contact: `/contact`
 
-The navigation updates pages without a full reload. When deploying to a static host, configure it to serve `index.html` for these routes.
+The navigation updates pages without a full reload. Vercel direct-route refreshes are handled by `vercel.json`; configure equivalent SPA fallbacks when using another static host.
 
 ## Client profile photo
 
