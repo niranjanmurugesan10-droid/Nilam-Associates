@@ -25,6 +25,17 @@ npm run preview
 
 The production-ready files are generated in `dist/`.
 
+## Pages
+
+- Home: `/`
+- About: `/about`
+- Services: `/services`
+- Individual service details: `/services/:serviceId`
+- How it works: `/how-it-works`
+- Contact: `/contact`
+
+The navigation updates pages without a full reload. When deploying to a static host, configure it to serve `index.html` for these routes.
+
 ## Client profile photo
 
 The supplied screenshots show the business catalogue and a logo/profile graphic, but do not contain a clear portrait photo of G. Kumaran. A neutral placeholder is currently used.
